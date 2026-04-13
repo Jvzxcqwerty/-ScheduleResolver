@@ -13,25 +13,28 @@ class TaskModel {
   final double estimatedEffortHours;
   final String energyLevel;
 
-
-  TaskModel ({
-    required this.id, required this.title, required this.category, required this.date,
-    required this.startTime, required this.endTime, required this.urgency,
-    required this.importance, required this.estimatedEffortHours, required this.energyLevel,
-
+  TaskModel({
+    required this.id,
+    required this.title,
+    required this.category,
+    required this.date,
+    required this.startTime,
+    required this.endTime,
+    required this.urgency,
+    required this.importance,
+    required this.estimatedEffortHours,
+    required this.energyLevel,
 
 });
 
-
   Map<String, dynamic> toJson() {
     return {
-      'id' : id, 'title' : title, 'category' : category,
-      'date' : date.toIso8601String().split('T').first,
-      'startTime' : '\${startTime.hour} : \${startTime.minute}',
-      'endTime' : '\${endTime.hour} : \${endTime.minute}',
-      'urgency' :urgency, 'importance' : importance,
-      'estimatedEffortHours' : estimatedEffortHours, 'energyLevel' : energyLevel,
-
+      'id': id, 'title': title, 'category': category,
+      'date': date.toIso8601String().split('T').first,
+      'startTime': '\${startTime.hour}:\${starTime.minute}',
+      'endTime': '\${startTime.hour}:\${starTime.minute}',
+      'urgency': urgency, 'importance':importance,
+      'estimatedEfforHours':estimatedEffortHours, 'energyLevel':energyLevel,
     };
   }
 
